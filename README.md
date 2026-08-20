@@ -5,6 +5,16 @@ SNANDer - Serial Nor/nAND/Eeprom programmeR (based on CH347)
 
 ![ch347-nextProgrammer](photos/ch347-nextProgrammer.jpg)
 
+## 原作者与仓库来源
+
+本仓库是在以下原项目基础上修改而来，感谢原作者的开源贡献：
+
+- 原作者：[McMCC](https://github.com/McMCCRU/SNANDer) — [SNANDer](https://github.com/McMCCRU/SNANDer)（原始项目，GNU GPL v2.0）
+- 上游修改：[Droid-MAX/SNANDer](https://github.com/Droid-MAX/SNANDer)（Windows 构建优化）
+- CH347 支持：[ZhiyuanYuanNJ/SNANDer](https://github.com/ZhiyuanYuanNJ/SNANDer)
+
+本修改版继续遵循 **GNU GPL v2.0** 协议发布。
+
 ## 本修改版说明
 
 本目录包含针对 Winbond W25Q256FV/JV 和 CH347 Windows 通信的修改版。程序已经验证可识别：
